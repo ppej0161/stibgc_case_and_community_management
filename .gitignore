@@ -1,0 +1,7 @@
+config.php
+sessions/
+uploads/
+sess_*
+*.log
+*.sql
+.DS_Store

@@ -1,0 +1,66 @@
+
+@font-face {
+  font-family: 'LEMONMILKBOLD';
+  src: url('LEMONMILK-Bold.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato-Hairline';
+  src: url('Lato-Hairline.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato-Regular';
+  src: url('Lato-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root {
+  --bg:            #0c0f16;
+  --bg-sidebar:    #0a0d13;
+  --bg-panel:      #171b25;
+  --bg-form:       #161a24;
+  --bg-input:      #0e1118;
+  --bg-active:     #2a2f3d;
+
+  --border:        #262b38;
+  --border-soft:   #21242f;
+  --border-divider:#232733;
+  --border-input:  #2a2f3c;
+  --border-btn:    #333947;
+
+  --text:          #e8e9ee;
+  --text-strong:   #f3f4f7;
+  --text-body:     #d7d9de;
+  --text-nav:      #c7cad3;
+  --text-muted:    #9aa1af;
+  --text-dim:      #8d93a1;
+  --text-faint:    #7d8291;
+
+  --accent:        #e8a33d;
+  --link:          #e8b93d;
+  --focus:         #6f7aa8;
+  --btn:           #5a6690;
+  --btn-hover:     #757fac;
+
+  --danger:        #e06a5a;
+  --success:       #5fb87c;
+  --warning:       #e2b23d;
+
+  --font-ui:       -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-display:  "LEMONMILKBOLD", var(--font-ui);
+  --font-thin:     "Lato-Hairline", var(--font-ui);
+  --font-regular:  "Lato-Regular", var(--font-ui);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+}
+
+.hidden { display: none !important; }
